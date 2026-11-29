@@ -1,0 +1,2 @@
+# keep every file byte-for-byte (the installer scripts need their exact encoding and line endings)
+* -text

@@ -1,0 +1,427 @@
+{
+    "schema":  "rs2014_integrated_v1",
+    "bundle":  "RS2014 Visual Overhaul",
+    "version":  "2026.11.29",
+    "variant":  "anime",
+    "variant_ko":  "애니풍 관객",
+    "variant_en":  "Anime crowd",
+    "game_build":  "16576867",
+    "crowd_package":  "20261127_042252_0b3eb5f4",
+    "deltas":  [
+                   {
+                       "path":  "crowd.psarc",
+                       "original":  "53bcf772510404179e698c33ede89ab60a8e20e323453fa7bf8e7c39e0805aa3",
+                       "patched":  "dc50a78ed6d1844c4d20890e9e41e6e83a839b57c6e8ae4d7ab3f880b594b198",
+                       "size":  1432141121,
+                       "delta":  "crowd.psarc.delta",
+                       "delta_sha256":  "b8d5256cb6ee78bd8729db37dcd6f36027de81a5104188a280a8889e2cf94068",
+                       "known":  [
+                                     {
+                                         "sha256":  "0cc240b7701be2f41c9a9f9b2fa8eab8e64a75d8c7b9403c4160f015a578e2b1",
+                                         "label":  "관객개선모드 A 2026.11.14 (실사 512) / crowd mod A 2026.11.14 (photo 512)"
+                                     },
+                                     {
+                                         "sha256":  "494f45304e1912be1bbbaa5340c45524e19160dff76bbc521549142cf2a3d3b7",
+                                         "label":  "실사 1024 (통합판 또는 키트) / realistic 1024 (integrated or kit)"
+                                     },
+                                     {
+                                         "sha256":  "f6b8b444703f867e8f5c4696ea5e130312d68ca6d5182559e10572a1072ac88a",
+                                         "label":  "애니풍 512 (저사양판 또는 키트) / anime 512 (lower video memory, or kit)"
+                                     },
+                                     {
+                                         "sha256":  "fff91995ad2ab02322b6e81159688812749775f8f09c489c9532323f68d10ca4",
+                                         "label":  "실사 512 (저사양판 또는 키트) / realistic 512 (lower video memory, or kit)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "path":  "static.psarc",
+                       "original":  "88a041f5e5505c9ef0ade28dceb2526b366fa6279ce9f633cc9a8903bfcba455",
+                       "patched":  "92b21b295a271dd5e520e2694f80ef1d7ad5c880ee16e0ed3aaf5d2308c31879",
+                       "size":  56274784,
+                       "delta":  "static.psarc.delta",
+                       "delta_sha256":  "cb016e3666d6c94c003b27031ca7be677ecfda2d6544e9a07050219d2eb73685",
+                       "known":  [
+                                     {
+                                         "sha256":  "a3fbee3621e4b96ad68d1906d8afb1365c65eddcd2d1e7b3f582e042009e7873",
+                                         "label":  "실사풍 통합판 (새 판 static) / realistic integrated (new build static)"
+                                     }
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_lg_01.psarc",
+                       "original":  "d7f5745842e778dce8841caec86d8fc37fd82d514663bb048857d2c5d8b1337d",
+                       "patched":  "40d4a85e9fc5b6c520f8680092efe0a55d2413561f26334bceb0d30e387e371c",
+                       "size":  12968543,
+                       "delta":  "venues__venue_lg_01.psarc.delta",
+                       "delta_sha256":  "949c3065b0c09645d98b97aac3867bb19952d78ef39acc456c531505740ad6b8",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_lg_02.psarc",
+                       "original":  "5183b80602e687a14c5c0481f5e98b07e10d65bd3abf4680b0564893da293181",
+                       "patched":  "28fc14f84d55c74e3eeafa1daf61a0762bf04527b5f4f27397ba1db1c6120c35",
+                       "size":  7822552,
+                       "delta":  "venues__venue_lg_02.psarc.delta",
+                       "delta_sha256":  "df3f89dd44be47d8bcbe66c0d6407cbcece0b3fbc7168fe60e82ee76fe9b213b",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_lg_03.psarc",
+                       "original":  "f9c13512dd28d7aa603f276300026eba10bd8683be20df190ddbed2731051a2f",
+                       "patched":  "afab7a12b4a8047a8ecb0a215174257ebcae3a4243802782c9908a95dc495a2c",
+                       "size":  10739866,
+                       "delta":  "venues__venue_lg_03.psarc.delta",
+                       "delta_sha256":  "69b69e7f20e70792bea38033f3f82a27c7c084b7071a2ddaa1500a6c3a2494af",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_lg_04.psarc",
+                       "original":  "125c590784d4b5a5ce6bc7fff5a1a3cf37ae9469cb0635d5ae9900e62d2c3023",
+                       "patched":  "bb128c93816462027ced1268472aba7feaef04ed23fa88761ea884fe506e06f7",
+                       "size":  9463048,
+                       "delta":  "venues__venue_lg_04.psarc.delta",
+                       "delta_sha256":  "8ef478f8c21f873d6e57f21baecaf302463f33ca9f24f4e0b961db25a19cb413",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_lg_05.psarc",
+                       "original":  "cdeca54a7256004b73bdaee44e917681eedc99cc1880de4cfe1a93e967a379d4",
+                       "patched":  "304e21d98702e478e3ce53f0e3f5a78f469072e5818ab755412f0beaf42c3f0f",
+                       "size":  14262138,
+                       "delta":  "venues__venue_lg_05.psarc.delta",
+                       "delta_sha256":  "755ea5a4e16a485051c967d1925dc9761766393da550261c079ec3385293162e",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_med_01.psarc",
+                       "original":  "1dfb0f93742f9749039d9766270bb18c4e342b7825cd06181b832cf27ea4fbf9",
+                       "patched":  "62bd17ff242d8aaaabda74e2eb2ef8f65cf22b95ba2b22df49c39db14886424f",
+                       "size":  13037683,
+                       "delta":  "venues__venue_med_01.psarc.delta",
+                       "delta_sha256":  "77631efae92dba568dd6b3db936b20629508b2d4450ca8d1446d00c14cd7a990",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_med_02.psarc",
+                       "original":  "eeeb63d3a167165d429696a453a824f993e1e1e5e5c95c787f65f811f9b289ff",
+                       "patched":  "b62328ef1727f9dcf454c68c3d8ae5fd0ce113e50da2a43f73080de94e686ba3",
+                       "size":  15075636,
+                       "delta":  "venues__venue_med_02.psarc.delta",
+                       "delta_sha256":  "ae0db7fea07bcc2d1f107f24a9227945b56a1ba49a96a1b45b2b6b6c86b23491",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_med_03.psarc",
+                       "original":  "56b50dc29d4f97d572899de780d28510fff58a1db97788f2c61f01c6177c9d08",
+                       "patched":  "d93af5efb8e170da945a939dfec2ee5030de8132d9104ab205c33a6b86411bcf",
+                       "size":  10629932,
+                       "delta":  "venues__venue_med_03.psarc.delta",
+                       "delta_sha256":  "fad884b67e867ac5e88d27970c7937f2908d9970ad688ac87a143d2a744f13de",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_med_04.psarc",
+                       "original":  "5314b27743952f448efabccf16525a3644c85ee9b96e5efcf405c6fb32d469a6",
+                       "patched":  "58309aac37b3de2b8c595a77d4122cc66fc0618958480f077f683e074685a1a0",
+                       "size":  17215280,
+                       "delta":  "venues__venue_med_04.psarc.delta",
+                       "delta_sha256":  "bf1ef788156adcd024266d4218a63f5c6e46a60a49ad7bc24b384d2b9afb8151",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_med_05.psarc",
+                       "original":  "87fc48ac9e5acb6b8dde47ea835b52f03eaf7ae7d5fe92f25adbfd710b6c3a4b",
+                       "patched":  "c3c24e879ff66249f0d80f16c22df6bd458279b86288f88c051dd0fe78a27696",
+                       "size":  18846249,
+                       "delta":  "venues__venue_med_05.psarc.delta",
+                       "delta_sha256":  "bd8052551caac637ca36c287f79754bd065156a76d571fb36f1d05720c6d59f5",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_med_06.psarc",
+                       "original":  "08b8c75a9f354f8e5454d335598660d07a2ef2f9dbfc60d210c2292d824a9d43",
+                       "patched":  "9c843b14cc1de8b2cc67a2ebafaddea84a7f9d4cb7b1fc0bfde91855f51fc43f",
+                       "size":  5099949,
+                       "delta":  "venues__venue_med_06.psarc.delta",
+                       "delta_sha256":  "b2f46aaa60e88e4ff44835304f9e4b712b4863f7f2e9e1fa278e60b12e82fab2",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_sm_01.psarc",
+                       "original":  "f3054182d1a59b38c7f77e64579cfcbb16d743ce80b8de69ce85e23c2b362cd3",
+                       "patched":  "cb7e0c669e2f86922aa83ce1510dd41217103c0e9f726cdb37f7ecdec3ad0b69",
+                       "size":  10209478,
+                       "delta":  "venues__venue_sm_01.psarc.delta",
+                       "delta_sha256":  "70e5b4d8c5efdb639c63601be59e3a03f84a572ad7c511c0168bafed2b4959c5",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_sm_02.psarc",
+                       "original":  "e38829f7b5b164dfcc37e649d9f551b433efbeedeb31814e17094be92b8b00e2",
+                       "patched":  "0798d5bc347c95f624fe1f98bedaac6e831f1d1ab277572ba1436628b37ee0bc",
+                       "size":  14182953,
+                       "delta":  "venues__venue_sm_02.psarc.delta",
+                       "delta_sha256":  "67df419e9b89c1efd8a0103794e822fb4bf3c5b2762e3edc6d89b47918dd1816",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_sm_03.psarc",
+                       "original":  "15f7c561080cec667a0b8ef2a88ef5e585935e909755bd76ce8525b13453a632",
+                       "patched":  "09e89b2739d78d0582f6a0d9492221b65d6a38ac13fe3f63f88055b1a50cb84e",
+                       "size":  15634388,
+                       "delta":  "venues__venue_sm_03.psarc.delta",
+                       "delta_sha256":  "53f83fce91837a9703cb21c7d2aa8f770f62105ed92a9de4391327640feb312f",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_sm_04.psarc",
+                       "original":  "27dcb43f7533b2ff3e74214da50e66d3f5215950e2161ef2f0053286e0e39072",
+                       "patched":  "bbfe973994ac5af6051b3491b61c0b3fa175f76351cb2ab3e604881d7d7413d9",
+                       "size":  16105198,
+                       "delta":  "venues__venue_sm_04.psarc.delta",
+                       "delta_sha256":  "5856d346bcca821b5048987bdece6df99081c406da314656a4080d339bb05bf3",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_sm_05.psarc",
+                       "original":  "642d21f63b168bd17d89738c0aec98a747ed0f5e9298611367347209ddd2a55f",
+                       "patched":  "6b1e4a930c81fc826f26898c5c5d1cc5c176ae4be1dada6128044b388a62848b",
+                       "size":  8616337,
+                       "delta":  "venues__venue_sm_05.psarc.delta",
+                       "delta_sha256":  "9fa79e6e9feaf7ac18c2e7cd459950116ebf0f9a73c4fe120bc99fe80836b68e",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "venues/venue_sm_06.psarc",
+                       "original":  "ed9edfbc81f2c4bea70b52f91af20af994109d53850a8c91c36a64386c9025d9",
+                       "patched":  "aa2c1d761550bc8c1c168270ef8b2eab52eecfde2b896f0f40922d8ba241703f",
+                       "size":  12125231,
+                       "delta":  "venues__venue_sm_06.psarc.delta",
+                       "delta_sha256":  "efe9aab54b5d07f26a87b7acfdcc7a024edf11b6c7ac8c387925ff11ffca7df2",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "base/dependency_songcomponents.psarc",
+                       "original":  "64bf0ad94026b319ec08c6c8b5c52f3e5a7d5bde68b66240c9884e606848a0cc",
+                       "patched":  "3db37f301ff1db8dd26ed5344fd5de9c4deb6e4ff4ca9a9567ecc69ba7d527a4",
+                       "size":  3609028,
+                       "delta":  "base__dependency_songcomponents.psarc.delta",
+                       "delta_sha256":  "8aca53d5d26985ca2bcc0a116fd3453de1fd6d9a67e52a4e5615e3a7c3997d26",
+                       "known":  [
+
+                                 ]
+                   },
+                   {
+                       "path":  "base/dependency_guitarcommon.psarc",
+                       "original":  "909bc0b09fb3b0c6a24a321a1ccc3a5f9548632ce7acbe369a024c32206d76ea",
+                       "patched":  "c0317bf917e8f12303d0786efc9bb97fb40372e1f1db456ace9b99a7204eee23",
+                       "size":  1636906,
+                       "delta":  "base__dependency_guitarcommon.psarc.delta",
+                       "delta_sha256":  "05ab2f2be7478610959601d8c425168699f7bec4d601a38b984f523320b3f78a",
+                       "known":  [
+
+                                 ]
+                   }
+               ],
+    "runtime":  [
+                    {
+                        "path":  "d3d9.dll",
+                        "patched":  "d41ca653aecf31144ef4f07da92fc6c922d91855a1c9880185d80d5ba5e9cf94",
+                        "kind":  "dll",
+                        "known":  [
+                                      {
+                                          "sha256":  "ddcd4112a163be82dea6567243a601e70868180bba860e84ac367bb276cb0f67",
+                                          "label":  "관객 DLL ddcd4112 (A 2026.11.14) / crowd DLL ddcd4112"
+                                      },
+                                      {
+                                          "sha256":  "bfca27c9a4cf1d0d8ceb37952466c57a91194ed71071cfde974057e455777843",
+                                          "label":  "관객 DLL bfca27c9 (1024 키트) / crowd DLL bfca27c9 (1024 kit)"
+                                      },
+                                      {
+                                          "sha256":  "ee38949fbcddf70bad5761a12254a586dacf9f97d263a24e7c4157ced707ead0",
+                                          "label":  "관객 DLL ee38949f (끊김 수정 시험판) / crowd DLL ee38949f (test)"
+                                      },
+                                      {
+                                          "sha256":  "b793b10c921f372f33c7bb71531021ae03f7022b2113386f696ed50f49d2c2df",
+                                          "label":  "관객 DLL b793b10c (제품 후보) / crowd DLL b793b10c"
+                                      },
+                                      {
+                                          "sha256":  "80d7f65cbb5ac086c4852908afe16a4141dd7d9a1e96e7376ae75a789a81eff8",
+                                          "label":  "관객 DLL 80d7f65c (2017 판용 통합판) / crowd DLL 80d7f65c (integrated, 2017 build)"
+                                      },
+                                      {
+                                          "sha256":  "a1858f35c8be9f0e806d5f87d6afcd61e6caa84d6bf0319f299484e18ff73cd0",
+                                          "label":  "관객 DLL a1858f35 (통합판 2026.11.28~2026.11.30) / crowd DLL a1858f35 (integrated 2026.11.28-2026.11.30)"
+                                      }
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_shader_probe.ini",
+                        "patched":  "b15f14131bf6a64db8f6500d861b82b963c1a439c92976e154d272966daca2e1",
+                        "kind":  "fixed",
+                        "known":  [
+
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_venue_light.ini",
+                        "patched":  "953bdd335c63761f39fddfbb832c4d220e0b2748e9f43e55a9ed59ddbee4d0fb",
+                        "kind":  "fixed",
+                        "known":  [
+
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_song_energy.ini",
+                        "patched":  "6f8e3ac73ec04a6f08ea1739627cd4daa296108655a4fe594e86228569f36d0b",
+                        "kind":  "user",
+                        "known":  [
+
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_side_targets.csv",
+                        "patched":  "473e3d1337f8a8a48439c380a2e0fc198273e571f279482ef8d45e4db431caf3",
+                        "kind":  "fixed",
+                        "known":  [
+
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_vram.ini",
+                        "patched":  "1257c16b7df6ea3a9326dd6fc55296c05665774eaa129283ed0aeb71dc598c21",
+                        "kind":  "user",
+                        "known":  [
+                                      {
+                                          "sha256":  "6acbc6a4c30b6fac35bf2487b02d45673e27c7d4f8b81cc1a57fcd0291fcd3ba",
+                                          "label":  "1024 키트 / 1024 kit"
+                                      },
+                                      {
+                                          "sha256":  "c2d9eefefc7fa8f2fa1747e905233ef79f81b4d329f7990c3b88dee8e398009b",
+                                          "label":  "끊김 수정 시험판 / hitch test kit"
+                                      }
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_lyrics.ini",
+                        "patched":  "ab2eedd58805a5e5aba5cfe24fecb19860b6ab95decef38b646a03477d9a993f",
+                        "kind":  "user",
+                        "known":  [
+                                      {
+                                          "sha256":  "c9852b15a932973e7a186f0868c1b3cae89146f52c6eb459da59377449a6b75b",
+                                          "label":  "예전 가사 설정 / earlier lyrics settings"
+                                      }
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_fonts/Jost-600-Semi.ttf",
+                        "patched":  "45136d63fdbe5d304d2c23487918fe6bb84d0de40e0c3bc18e2fe75f8a8d1686",
+                        "kind":  "fixed",
+                        "known":  [
+
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_fonts/OFL.txt",
+                        "patched":  "1af3438a4d5f0ed2bdbc5751a5a67ebf6d537334161184b7fbb68503ef0ea0c5",
+                        "kind":  "fixed",
+                        "known":  [
+
+                                  ]
+                    }
+                ],
+    "retired":  [
+                    {
+                        "path":  "crowd_tone_volume.csv",
+                        "known":  [
+                                      {
+                                          "sha256":  "7b85568494b8d309a17288c2e651c6e5f0598edd387d5b4f20a12bd5300f726c",
+                                          "label":  "예전 설치본의 소리 기능 파일 / sound feature file of an earlier bundle"
+                                      }
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_tone_volume.ini",
+                        "known":  [
+                                      {
+                                          "sha256":  "1bf7f1e077b33e33c5d5d6b9d5649107bfb6521f69dba03ab7ccc0119b64c826",
+                                          "label":  "예전 설치본의 소리 기능 파일 / sound feature file of an earlier bundle"
+                                      }
+                                  ]
+                    },
+                    {
+                        "path":  "crowd_cab_banks.csv",
+                        "known":  [
+                                      {
+                                          "sha256":  "daa1bad8adbef7680f363ebd238ef81e983bdc870654965cf2fe8c344807f9c9",
+                                          "label":  "예전 설치본의 소리 기능 파일 / sound feature file of an earlier bundle"
+                                      }
+                                  ]
+                    }
+                ],
+    "personal":  [
+                     "crowd_song_energy.csv",
+                     "crowd_input_gain.ini",
+                     "crowd_tone_edit.csv",
+                     "crowd_song_energy_override.csv"
+                 ],
+    "lyrics_test_dlls":  [
+                             "e12933194aef55f64314ccc0b001a659962b4a04266768fb056869055f1c5642",
+                             "8659c832108de5920fedce57603c80cc1d60dca974a0d6328af2965063162bc5",
+                             "b9c0ccf58563f9eb8293cc47be1562c00797704ba2a452f0d66c7ec19efe9c77",
+                             "1607a95be8a257f18388589589c4e998a65908379499572f1ec7fe557c5f04c7"
+                         ],
+    "exe":  {
+                "original":  "0d42e2ff3c7af6843ecb81259cc64f1ddefa1397b7ce53fdcf0a05d0b61a0dc3",
+                "patched":  "0d42e2ff3c7af6843ecb81259cc64f1ddefa1397b7ce53fdcf0a05d0b61a0dc3",
+                "edits":  [
+
+                          ],
+                "old_builds":  [
+                                   {
+                                       "sha256":  "a7258461101da0201707f5c272baaa62a3d3d10b3d2213c0d0f21cc83b4588da",
+                                       "label":  "2017 판 a7258461 / 2017 build a7258461"
+                                   },
+                                   {
+                                       "sha256":  "45a447b438d3abb6d46b1b30b9fff73a759b850e13a1690282a5b79ac838298d",
+                                       "label":  "2017 판 + 4GB 45a447b4 / 2017 build + 4 GB 45a447b4"
+                                   }
+                               ]
+            },
+    "ultrawide_enabled":  true
+}
